@@ -3,7 +3,7 @@
 **ワンタップで軌道を切り替えて障害物を避ける、ハイパーカジュアルゲーム**（Unity / C#）
 
 <!-- 公開後に URL を差し替える -->
-▶ **プレイする（ブラウザ / スマホ対応）**: https://&lt;tanukirin-dev&gt;.github.io/OrbitSwitch/
+▶ **プレイする（ブラウザ / スマホ対応）**: https://tanukirin-dev.github.io/OrbitSwitch/
 
 <!-- プレイ動画の GIF を docs/media/demo.gif に置くと表示される -->
 <!-- ![demo](docs/media/demo.gif) -->
