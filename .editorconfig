@@ -1,0 +1,183 @@
+# 上位ディレクトリから .editorconfig 設定を継承する場合は、以下の行を削除します
+root = true
+
+# C# ファイル
+[*.cs]
+
+#### コア EditorConfig オプション ####
+
+# インデントと間隔
+indent_size = 4
+indent_style = space
+tab_width = 4
+
+# 改行設定
+end_of_line = lf
+
+# その他
+charset = utf-8-bom
+
+#### C# 書式ルール ####
+
+# 改行設定
+csharp_new_line_before_catch = true
+csharp_new_line_before_else = true
+csharp_new_line_before_finally = true
+csharp_new_line_before_members_in_anonymous_types = true
+csharp_new_line_before_members_in_object_initializers = true
+csharp_new_line_before_open_brace = all
+csharp_new_line_between_query_expression_clauses = true
+
+# インデント設定
+csharp_indent_block_contents = true
+csharp_indent_braces = false
+csharp_indent_case_contents = true
+csharp_indent_case_contents_when_block = false
+csharp_indent_labels = flush_left
+csharp_indent_switch_labels = true
+
+# スペース設定
+csharp_space_after_cast = false
+csharp_space_after_colon_in_inheritance_clause = true
+csharp_space_after_comma = true
+csharp_space_after_dot = false
+csharp_space_after_keywords_in_control_flow_statements = true
+csharp_space_after_semicolon_in_for_statement = true
+csharp_space_around_binary_operators = before_and_after
+csharp_space_around_declaration_statements = false
+csharp_space_before_colon_in_inheritance_clause = true
+csharp_space_before_comma = false
+csharp_space_before_dot = false
+csharp_space_before_open_square_brackets = false
+csharp_space_before_semicolon_in_for_statement = false
+csharp_space_between_empty_square_brackets = false
+csharp_space_between_method_call_empty_parameter_list_parentheses = false
+csharp_space_between_method_call_name_and_opening_parenthesis = false
+csharp_space_between_method_call_parameter_list_parentheses = true
+csharp_space_between_method_declaration_empty_parameter_list_parentheses = false
+csharp_space_between_method_declaration_name_and_open_parenthesis = false
+csharp_space_between_method_declaration_parameter_list_parentheses = true
+csharp_space_between_parentheses = expressions,type_casts,control_flow_statements
+csharp_space_between_square_brackets = true
+
+# 折り返しの設定
+csharp_preserve_single_line_blocks = true
+csharp_preserve_single_line_statements = true
+
+#### 命名スタイル ####
+
+# 名前付けルール
+
+dotnet_naming_rule.型_should_be_パスカル_ケース.severity = suggestion
+dotnet_naming_rule.型_should_be_パスカル_ケース.symbols = 型
+dotnet_naming_rule.型_should_be_パスカル_ケース.style = パスカル_ケース
+
+dotnet_naming_rule.名前空間_should_be_パスカル_ケース.severity = suggestion
+dotnet_naming_rule.名前空間_should_be_パスカル_ケース.symbols = 名前空間
+dotnet_naming_rule.名前空間_should_be_パスカル_ケース.style = パスカル_ケース
+
+dotnet_naming_rule.インターフェース_should_be_i___パスカル_ケース.severity = suggestion
+dotnet_naming_rule.インターフェース_should_be_i___パスカル_ケース.symbols = インターフェース
+dotnet_naming_rule.インターフェース_should_be_i___パスカル_ケース.style = i___パスカル_ケース
+
+dotnet_naming_rule.フィールド以外のメンバー_should_be_パスカル_ケース.severity = suggestion
+dotnet_naming_rule.フィールド以外のメンバー_should_be_パスカル_ケース.symbols = フィールド以外のメンバー
+dotnet_naming_rule.フィールド以外のメンバー_should_be_パスカル_ケース.style = パスカル_ケース
+
+dotnet_naming_rule.コンパイル時定数_should_be_パスカル_ケース.severity = suggestion
+dotnet_naming_rule.コンパイル時定数_should_be_パスカル_ケース.symbols = コンパイル時定数
+dotnet_naming_rule.コンパイル時定数_should_be_パスカル_ケース.style = パスカル_ケース
+
+dotnet_naming_rule.実行時定数_should_be_パスカル_ケース.severity = suggestion
+dotnet_naming_rule.実行時定数_should_be_パスカル_ケース.symbols = 実行時定数
+dotnet_naming_rule.実行時定数_should_be_パスカル_ケース.style = パスカル_ケース
+
+dotnet_naming_rule.プライベートフィールド_should_be_キャメル_ケース.severity = suggestion
+dotnet_naming_rule.プライベートフィールド_should_be_キャメル_ケース.symbols = プライベートフィールド
+dotnet_naming_rule.プライベートフィールド_should_be_キャメル_ケース.style = キャメル_ケース
+
+dotnet_naming_rule.その他フィールド_should_be_パスカル_ケース.severity = suggestion
+dotnet_naming_rule.その他フィールド_should_be_パスカル_ケース.symbols = その他フィールド
+dotnet_naming_rule.その他フィールド_should_be_パスカル_ケース.style = パスカル_ケース
+
+dotnet_naming_rule.ローカル定数_should_be_キャメル_ケース.severity = suggestion
+dotnet_naming_rule.ローカル定数_should_be_キャメル_ケース.symbols = ローカル定数
+dotnet_naming_rule.ローカル定数_should_be_キャメル_ケース.style = パスカル_ケース
+
+dotnet_naming_rule.ローカル変数_should_be_キャメル_ケース.severity = suggestion
+dotnet_naming_rule.ローカル変数_should_be_キャメル_ケース.symbols = ローカル変数
+dotnet_naming_rule.ローカル変数_should_be_キャメル_ケース.style = キャメル_ケース
+
+dotnet_naming_rule.パラメーター_should_be_キャメル_ケース.severity = suggestion
+dotnet_naming_rule.パラメーター_should_be_キャメル_ケース.symbols = パラメーター
+dotnet_naming_rule.パラメーター_should_be_キャメル_ケース.style = キャメル_ケース
+
+# 記号の仕様
+
+dotnet_naming_symbols.型.applicable_kinds = type_parameter, class, struct, enum, delegate
+dotnet_naming_symbols.型.applicable_accessibilities = *
+dotnet_naming_symbols.型.required_modifiers = 
+
+dotnet_naming_symbols.名前空間.applicable_kinds = namespace
+dotnet_naming_symbols.名前空間.applicable_accessibilities = *
+dotnet_naming_symbols.名前空間.required_modifiers = 
+
+dotnet_naming_symbols.インターフェース.applicable_kinds = interface
+dotnet_naming_symbols.インターフェース.applicable_accessibilities = *
+dotnet_naming_symbols.インターフェース.required_modifiers = 
+
+dotnet_naming_symbols.フィールド以外のメンバー.applicable_kinds = property, event, method
+dotnet_naming_symbols.フィールド以外のメンバー.applicable_accessibilities = *
+dotnet_naming_symbols.フィールド以外のメンバー.required_modifiers = 
+
+dotnet_naming_symbols.コンパイル時定数.applicable_kinds = field
+dotnet_naming_symbols.コンパイル時定数.applicable_accessibilities = *
+dotnet_naming_symbols.コンパイル時定数.required_modifiers = const
+
+dotnet_naming_symbols.実行時定数.applicable_kinds = field
+dotnet_naming_symbols.実行時定数.applicable_accessibilities = *
+dotnet_naming_symbols.実行時定数.required_modifiers = readonly, static
+
+dotnet_naming_symbols.プライベートフィールド.applicable_kinds = field
+dotnet_naming_symbols.プライベートフィールド.applicable_accessibilities = private
+dotnet_naming_symbols.プライベートフィールド.required_modifiers = 
+
+dotnet_naming_symbols.その他フィールド.applicable_kinds = field
+dotnet_naming_symbols.その他フィールド.applicable_accessibilities = public, internal, protected, protected_internal, private_protected, local
+dotnet_naming_symbols.その他フィールド.required_modifiers = 
+
+dotnet_naming_symbols.ローカル定数.applicable_kinds = local
+dotnet_naming_symbols.ローカル定数.applicable_accessibilities = *
+dotnet_naming_symbols.ローカル定数.required_modifiers = const
+
+dotnet_naming_symbols.ローカル変数.applicable_kinds = local
+dotnet_naming_symbols.ローカル変数.applicable_accessibilities = *
+dotnet_naming_symbols.ローカル変数.required_modifiers = 
+
+dotnet_naming_symbols.パラメーター.applicable_kinds = parameter
+dotnet_naming_symbols.パラメーター.applicable_accessibilities = *
+dotnet_naming_symbols.パラメーター.required_modifiers = 
+
+# 命名スタイル
+
+dotnet_naming_style.パスカル_ケース.required_prefix = 
+dotnet_naming_style.パスカル_ケース.required_suffix = 
+dotnet_naming_style.パスカル_ケース.word_separator = 
+dotnet_naming_style.パスカル_ケース.capitalization = pascal_case
+
+dotnet_naming_style.i___パスカル_ケース.required_prefix = I
+dotnet_naming_style.i___パスカル_ケース.required_suffix = 
+dotnet_naming_style.i___パスカル_ケース.word_separator = 
+dotnet_naming_style.i___パスカル_ケース.capitalization = pascal_case
+
+dotnet_naming_style.キャメル_ケース.required_prefix = 
+dotnet_naming_style.キャメル_ケース.required_suffix = 
+dotnet_naming_style.キャメル_ケース.word_separator = 
+dotnet_naming_style.キャメル_ケース.capitalization = camel_case
+
+dotnet_diagnostic.IDE0001.severity = warning
+dotnet_diagnostic.IDE0002.severity = warning
+dotnet_diagnostic.IDE0004.severity = warning
+dotnet_diagnostic.IDE0051.severity = warning
+dotnet_diagnostic.IDE0052.severity = warning
+dotnet_diagnostic.UNT0008.severity = warning

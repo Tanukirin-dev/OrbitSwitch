@@ -1,0 +1,9 @@
+{
+    "name": "OrbitSwitch",
+    "rootNamespace": "OrbitSwitch",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.TextMeshPro"
+    ],
+    "autoReferenced": true
+}

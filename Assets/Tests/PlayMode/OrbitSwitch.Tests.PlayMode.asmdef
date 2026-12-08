@@ -1,0 +1,18 @@
+{
+    "name": "OrbitSwitch.Tests.PlayMode",
+    "rootNamespace": "OrbitSwitch.Tests",
+    "references": [
+        "OrbitSwitch",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "optionalUnityReferences": [],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}
