@@ -1,5 +1,6 @@
-* text=auto
-*.cs text diff=csharp
+# 改行コードは .editorconfig に合わせて LF に統一（core.autocrlf の設定に左右されないようにする）
+* text=auto eol=lf
+*.cs text eol=lf diff=csharp
 *.unity text eol=lf merge=unityyamlmerge
 *.prefab text eol=lf merge=unityyamlmerge
 *.asset text eol=lf merge=unityyamlmerge

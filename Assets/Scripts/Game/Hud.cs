@@ -31,15 +31,16 @@ namespace OrbitSwitch
 
         // 画面の基準点
         private static readonly Vector2 TopCenter = new Vector2( 0.5f, 1f );
-        private static readonly Vector2 MiddleCenter = new Vector2( 0.5f, 0.5f );
         private static readonly Vector2 BottomCenter = new Vector2( 0.5f, 0f );
 
         // 各テキストの配置（基準解像度 1080x1920 で指定）
-        private static readonly TextLayout ScoreLayout = new TextLayout( TopCenter, new Vector2( 0f, -230f ), 180f, FontStyles.Bold );
-        private static readonly TextLayout HeadlineLayout = new TextLayout( MiddleCenter, new Vector2( 0f, 560f ), 130f, FontStyles.Bold );
-        private static readonly TextLayout PromptLayout = new TextLayout( BottomCenter, new Vector2( 0f, 420f ), 70f, FontStyles.Bold );
-        private static readonly TextLayout HintLayout = new TextLayout( BottomCenter, new Vector2( 0f, 320f ), 44f, FontStyles.Normal );
-        private static readonly TextLayout BestLayout = new TextLayout( BottomCenter, new Vector2( 0f, 200f ), 56f, FontStyles.Normal );
+        // スコアと見出しは縦に並ぶため、どちらも画面上端を基準に
+        private static readonly TextLayout ScoreLayout = new TextLayout( TopCenter, new Vector2( 0f, -170f ), 150f, FontStyles.Bold );
+        private static readonly TextLayout HeadlineLayout = new TextLayout( TopCenter, new Vector2( 0f, -320f ), 110f, FontStyles.Bold );
+        private static readonly Vector2 TitleHeadlinePosition = new Vector2( 0f, -250f );   // タイトル（2 行）はスコアが出ないので上に寄せる
+        private static readonly TextLayout PromptLayout = new TextLayout( BottomCenter, new Vector2( 0f, 330f ), 70f, FontStyles.Bold );
+        private static readonly TextLayout HintLayout = new TextLayout( BottomCenter, new Vector2( 0f, 250f ), 44f, FontStyles.Normal );
+        private static readonly TextLayout BestLayout = new TextLayout( BottomCenter, new Vector2( 0f, 160f ), 56f, FontStyles.Normal );
 
         // Canvas
         private static readonly Vector2 ReferenceResolution = new Vector2( 1080f, 1920f );
@@ -120,6 +121,7 @@ namespace OrbitSwitch
         public void ShowTitle( int best )
         {
             m_Score.enabled = false;
+            m_Headline.rectTransform.anchoredPosition = TitleHeadlinePosition;
             Show( m_Headline, TitleText );
             Show( m_Prompt, StartPromptText );
             Show( m_Hint, HowToPlayText );
@@ -143,6 +145,7 @@ namespace OrbitSwitch
         /// </summary>
         public void ShowGameOver( int best, bool newBest )
         {
+            m_Headline.rectTransform.anchoredPosition = HeadlineLayout.Position;
             Show( m_Headline, newBest ? NewBestText : GameOverText );
             Show( m_Prompt, RetryPromptText );
             m_Hint.enabled = false;
